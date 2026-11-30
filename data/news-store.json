@@ -1,0 +1,77 @@
+{
+  "adminAuth": null,
+  "articles": [
+    {
+      "id": "adambridge-garments-expansion-2026",
+      "title": "Adambridge Private Limited Expands Garments Manufacturing & Quality Unit in Valanchery",
+      "category": "Company",
+      "summary": "Expanded apparel production lines and multi-stage fabric quality inspection now operational at our Moochikal, Valanchery manufacturing hub.",
+      "content": "Adambridge Private Limited (CIN: U17299KL2021PTC067793) has expanded its core garments manufacturing facility at Building No. 17/412-A, Moochikal, Valanchery PO, Kerala.\n\nThe upgraded floor strengthens our daily cut-and-sew capacity, fabric grading, and stitch inspection across infant wear, menswear, and lifestyle clothing lines.\n\nWholesale partners and trade inquiries can connect directly with our Valanchery office via Connect@adambridge.in or +91 7760890101.",
+      "publishedDate": "2026-11-15",
+      "status": "published",
+      "createdAt": "2026-11-15T09:00:00.000Z",
+      "updatedAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": "career-development-programs-2026",
+      "title": "New Cohort Opens for Adambridge Garments Career Development Programs",
+      "category": "Press",
+      "summary": "Structured skill training in garment tailoring, quality assurance, and production supervision launched for emerging apparel professionals in Kerala.",
+      "content": "A defining pillar of Adambridge Private Limited is our structured Career Development Program integrated directly with our garments manufacturing operations.\n\nParticipants receive practical hands-on training in pattern cutting, industrial stitching workflows, fabric GSM inspection, and floor supervision—creating clear career pathways within our manufacturing units.\n\nInterested candidates can explore open tracks and apply directly on the Career page.",
+      "publishedDate": "2026-11-10",
+      "status": "published",
+      "createdAt": "2026-11-10T10:30:00.000Z",
+      "updatedAt": "2026-11-10T10:30:00.000Z"
+    },
+    {
+      "id": "apparel-brands-portfolio-2026",
+      "title": "Four Apparel Pillars: ADB, Babylu, John Pilot & Zaiyara Manufactured Under Adambridge",
+      "category": "Brand",
+      "summary": "How our four garment brand divisions serve infant care, contemporary menswear, and lifestyle apparel with unified quality standards.",
+      "content": "Adambridge Private Limited manufactures and manages four specialized apparel brands—ADB, Babylu, John Pilot, and Zaiyara—backed by our centralized Valanchery production lines and our dedicated in-house application development team.\n\nFrom soft cotton infant essentials under Babylu to structured collections under John Pilot and Zaiyara, every garment passes rigorous stitch and fabric inspection before dispatch.",
+      "publishedDate": "2026-11-04",
+      "status": "published",
+      "createdAt": "2026-11-04T08:00:00.000Z",
+      "updatedAt": "2026-11-04T08:00:00.000Z"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job-garment-production-supervisor",
+      "title": "Garment Production & Quality Supervisor",
+      "department": "Garments Manufacturing",
+      "location": "Valanchery, Kerala",
+      "employmentType": "Full-Time",
+      "description": "Oversee daily cut-and-sew production lines, monitor fabric GSM and stitch quality across Babylu, John Pilot, and Zaiyara batches, and mentor floor trainees.",
+      "qualifications": "Diploma or degree in Apparel Production / Textile Technology or 2+ years garment floor supervision experience; strong leadership in Malayalam and English.",
+      "status": "published",
+      "createdAt": "2026-11-12T09:00:00.000Z",
+      "updatedAt": "2026-11-12T09:00:00.000Z"
+    },
+    {
+      "id": "job-career-program-trainee",
+      "title": "Apparel Career Development Trainee",
+      "department": "Career Development Program",
+      "location": "Valanchery, Kerala",
+      "employmentType": "Full-Time",
+      "description": "Join Adambridge’s structured career development track with hands-on training in pattern grading, industrial tailoring operations, and garment quality inspection.",
+      "qualifications": "Plus Two / ITI / Apparel Craft trainees or motivated freshers looking to build a long-term career in garments manufacturing and operations.",
+      "status": "published",
+      "createdAt": "2026-11-10T09:00:00.000Z",
+      "updatedAt": "2026-11-10T09:00:00.000Z"
+    },
+    {
+      "id": "job-application-developer",
+      "title": "Application Developer (In-House Tech Team)",
+      "department": "Application Development",
+      "location": "Valanchery / Hybrid",
+      "employmentType": "Full-Time",
+      "description": "Work inside Adambridge’s dedicated application development team building internal garment inventory tools, production dashboards, and brand web portals.",
+      "qualifications": "Bachelor degree in Computer Science or practical full-stack portfolio; proficiency in TypeScript, React, Node.js, and REST APIs.",
+      "status": "published",
+      "createdAt": "2026-11-05T09:00:00.000Z",
+      "updatedAt": "2026-11-05T09:00:00.000Z"
+    }
+  ],
+  "applications": []
+}

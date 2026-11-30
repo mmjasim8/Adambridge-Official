@@ -1,0 +1,95 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html,
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #000000;
+    color: #ffffff;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+  }
+}
+
+@keyframes adb-pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.55);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes adb-check-draw {
+  0% {
+    stroke-dashoffset: 60;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes adb-check-float {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes adb-ring-ripple {
+  0% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.42);
+  }
+}
+
+.adb-success-circle {
+  animation:
+    adb-pop-in 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards,
+    adb-check-float 1.8s ease-in-out 0.5s infinite;
+}
+
+.adb-success-ripple {
+  animation: adb-ring-ripple 1.8s cubic-bezier(0.16, 1, 0.3, 1) 0.25s infinite;
+}
+
+.adb-success-tick {
+  stroke-dasharray: 60;
+  stroke-dashoffset: 60;
+  animation: adb-check-draw 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .adb-success-circle,
+  .adb-success-ripple,
+  .adb-success-tick {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}

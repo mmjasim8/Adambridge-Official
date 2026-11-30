@@ -1,0 +1,6 @@
+{
+  "name": "Adambridge Private Limited",
+  "description": "Official corporate web application for Adambridge Private Limited — Garments Manufacturing, Apparel Brands, Career Development Programs, and In-House Application Development based in Valanchery, Kerala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
